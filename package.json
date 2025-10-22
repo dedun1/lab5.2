@@ -1,14 +1,13 @@
 {
-  "name": "lab5.2",
+  "name": "lab5-2",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Lab 5.2 - Node.js project",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "dedun1",
   "license": "ISC",
   "type": "commonjs"
 }
